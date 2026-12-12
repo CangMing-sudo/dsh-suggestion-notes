@@ -1,0 +1,4 @@
+# Loader patch: adds the suggestion-notes Host plugin to the profile.
+- insert:
+    - id: suggestion-notes
+      name: 'dsh-suggestion-notes'
