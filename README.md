@@ -4,8 +4,8 @@
 
 ## 安装
 
-- **插件市场**：在 DSH 的「插件市场」里搜 **便签 / suggestion-notes**，点安装（收录后可用）。
-- **直接装**：对 AI 说一句「用 plugin_manager 安装 `dsh-suggestion-notes@latest`」，等价于
+- **插件市场**：在 DSH 的「插件市场」里搜 **便签 / suggestion-notes**，点安装（已提交收录 PR）。
+- **npm 直接装**：`npm i dsh-suggestion-notes`（已发布 https://www.npmjs.com/package/dsh-suggestion-notes），或对 AI 说一句「用 plugin_manager 安装 `dsh-suggestion-notes@latest`」，等价于
   ```
   plugin_manager install_bundle  target: "dsh-suggestion-notes@latest"
   ```
